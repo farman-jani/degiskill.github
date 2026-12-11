@@ -1,2 +1,3 @@
 # degiskill.github
-Smart project
+Smart project.
+Author _ Farman jani
